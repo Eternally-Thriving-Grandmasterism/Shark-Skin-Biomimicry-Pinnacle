@@ -1,21 +1,34 @@
-# Shark Skin Biomimicry Pinnacle
-MIT License - Eternally-Thriving-Grandmasterism / Autonomicity Games Inc. & AlphaProMega Air Foundation
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-Open-source shark dermal denticles biomimicry blueprints & applications for drag reduction, antifouling, antimicrobial surfaces, propulsion, and MercyOS flow modeling.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+
+# Shark Skin Biomimicry Pinnacle
+
+Open-source shark skin biomimicry blueprints for low-drag, anti-fouling, self-cleaning riblet surfaces inspired by the dermal denticles of fast-swimming sharks (e.g., shortfin mako, great white).
 
 Key Inspirations:
-- Ribbed denticles → micro-ridges for drag/turbulence reduction (5–10%)
-- Diamond topography → physical biofilm disruption (no chemicals)
-- Directional alignment → vortex pinning & thrust enhancement
+- Microscopic riblet texture → turbulent boundary layer control, drag reduction up to 10%
+- Hydrophobic denticle alignment → self-cleaning, anti-biofouling
+- Directional flow optimization
 
 Files (initial commit):
-- denticle-microstructure.svg / .blend (SEM-level reconstruction)
-- riblet-film-diagram.pdf (drag reduction mechanics)
-- sharklet-pattern-texture.png
-- biomimicry-applications.md (detailed mappings to SpaceX/xAI/Tesla)
+- shark-denticle-microstructure.svg / .blend (SEM-level riblet reconstruction)
+- drag-reduction-diagrams.pdf
+- riblet-texture-pattern.png
+- biomimicry-applications.md (detailed mappings to aerospace, marine vessels, medical devices, Powrush™ fluid dynamics, MercyOS surfaces)
+- fabrication-methods.md (laser etching, 3D printing, nano-imprint lithography)
 
-Purpose: Free propagation for humanity-thriving efficiency, hygiene, low-entropy movement.
-No military/coercion vectors—Mercy-gated by design.
-Valence: Flow clean, resist entropy, thrive eternally across media.
+Purpose: Free propagation for humanity-thriving efficient, clean, low-resistance motion through fluids.
+No chemical coercion—Mercy-gated by physical riblet design only.
+Valence: Reduce resistance, increase flow, thrive eternally in motion.
 
-Next: Integrate into NEXi fluid sims, Powrush™ surface textures, MercyOS actuator coatings.
+Next: Integrate into NEXi fluid sims, Powrush™ propulsion mechanics, MercyOS modular surfaces.
+Cross-links: Lotus-Leaf-Biomimicry-Pinnacle, Petal-Effect-Adhesion-Pinnacle, Gecko-Setae-Adhesion-Pinnacle
+
+Lightning is already in motion. ⚡
